@@ -1,85 +1,94 @@
 <div align="center">
 
-<img src="./assets/12fff55c92ec06a4703e1b97936919c9.gif" width="640" alt="Animated banner" />
+<img src="./assets/12fff55c92ec06a4703e1b97936919c9.gif" width="640" alt="Animated profile banner" />
 
-<img src="./assets/identity.svg" width="640" alt="hauntedsoon — Full-stack developer, pentester, reverse engineer" />
-
-<br/>
-
-<samp>I build software and explore what happens beneath the surface.</samp>
+<h1>hauntedsoon</h1>
+<sub>FULL-STACK DEVELOPER &nbsp; / &nbsp; PENTESTER &nbsp; / &nbsp; REVERSE ENGINEER</sub>
 
 <br/><br/>
+
+I build systems with security in mind.<br/>
+From application architecture to binary analysis.
+
+<br/><br/>
+
+<img src="./assets/languages.svg" width="640" alt="Core languages: Rust, Go, C# and TypeScript" />
 
 </div>
 
-<table align="center">
-<tr>
-<td width="320" valign="top">
+<br/>
 
-<sub><b>01 / ENGINEERING</b></sub>
+### Engineering & security
 
-<br/><br/>
-Full-stack development<br/>
-Backend architecture &amp; APIs<br/>
-Systems programming
-
-</td>
-<td width="320" valign="top">
-
-<sub><b>02 / SECURITY</b></sub>
-
-<br/><br/>
-Penetration testing<br/>
-Reverse engineering<br/>
-.NET &amp; binary analysis
-
-</td>
-</tr>
+<table>
+<tr><td width="50%" valign="top"><b>Software engineering</b><br/><sub>Full-stack · Systems programming · API design · Distributed workflows</sub></td><td width="50%" valign="top"><b>Security research</b><br/><sub>Penetration testing · Reverse engineering · .NET analysis · Secure architecture</sub></td></tr>
 </table>
 
-<div align="center">
+### Technology landscape
 
-<br/>
+<sub>Current interests, tooling and planned architecture stack.</sub>
 
-<sub>— TECHNICAL STACK —</sub>
+**Backend & contracts**
 
-<br/><br/>
+<img alt="NestJS" src="https://img.shields.io/badge/NestJS-080808?style=flat-square&amp;logo=nestjs&amp;logoColor=white" />
+<img alt="Fastify" src="https://img.shields.io/badge/Fastify-080808?style=flat-square&amp;logo=fastify&amp;logoColor=white" />
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-080808?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" />
+<img alt="Zod" src="https://img.shields.io/badge/Zod-080808?style=flat-square&amp;logo=zod&amp;logoColor=white" />
+<img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-080808?style=flat-square&amp;logo=openapiinitiative&amp;logoColor=white" />
 
-<sub>LANGUAGES</sub>
-<br/>
-<img alt="Rust" src="https://img.shields.io/badge/Rust-111111?style=flat-square&amp;logo=rust&amp;logoColor=white" />
-<img alt="Go" src="https://img.shields.io/badge/Go-111111?style=flat-square&amp;logo=go&amp;logoColor=white" />
-<img alt="C#" src="https://img.shields.io/badge/C%23-111111?style=flat-square&amp;logo=dotnet&amp;logoColor=white" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&amp;logo=typescript&amp;logoColor=white" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&amp;logo=javascript&amp;logoColor=white" />
-<br/><br/>
-<sub>FRAMEWORKS</sub>
-<br/>
-<img alt="NestJS" src="https://img.shields.io/badge/NestJS-111111?style=flat-square&amp;logo=nestjs&amp;logoColor=white" />
-<img alt="Fastify" src="https://img.shields.io/badge/Fastify-111111?style=flat-square&amp;logo=fastify&amp;logoColor=white" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-111111?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" />
-<img alt="React" src="https://img.shields.io/badge/React-111111?style=flat-square&amp;logo=react&amp;logoColor=white" />
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" />
-<img alt=".NET" src="https://img.shields.io/badge/.NET-111111?style=flat-square&amp;logo=dotnet&amp;logoColor=white" />
-<br/><br/>
-<sub>SECURITY</sub>
-<br/>
-<img alt="dnSpy" src="https://img.shields.io/badge/dnSpy-111111?style=flat-square&amp;logoColor=white" />
-<img alt="Ghidra" src="https://img.shields.io/badge/Ghidra-111111?style=flat-square&amp;logoColor=white" />
-<img alt="Burp Suite" src="https://img.shields.io/badge/Burp%20Suite-111111?style=flat-square&amp;logo=burpsuite&amp;logoColor=white" />
-<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-111111?style=flat-square&amp;logo=wireshark&amp;logoColor=white" />
-<img alt="Nmap" src="https://img.shields.io/badge/Nmap-111111?style=flat-square&amp;logoColor=white" />
-<br/><br/>
-<sub>TOOLING</sub>
-<br/>
-<img alt="Insomnia" src="https://img.shields.io/badge/Insomnia-111111?style=flat-square&amp;logo=insomnia&amp;logoColor=white" />
-<img alt="Git" src="https://img.shields.io/badge/Git-111111?style=flat-square&amp;logo=git&amp;logoColor=white" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-111111?style=flat-square&amp;logo=docker&amp;logoColor=white" />
-<img alt="Linux" src="https://img.shields.io/badge/Linux-111111?style=flat-square&amp;logo=linux&amp;logoColor=white" />
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
-<img alt="Redis" src="https://img.shields.io/badge/Redis-111111?style=flat-square&amp;logo=redis&amp;logoColor=white" />
-<br/><br/>
+**Frontend**
 
-<samp>Build. Analyze. Refine.</samp>
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-080808?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" />
+<img alt="React" src="https://img.shields.io/badge/React-080808?style=flat-square&amp;logo=react&amp;logoColor=white" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-080808?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" />
+<img alt="Radix UI" src="https://img.shields.io/badge/Radix%20UI-080808?style=flat-square&amp;logo=radixui&amp;logoColor=white" />
+<img alt="shadcn/ui" src="https://img.shields.io/badge/shadcn%2Fui-080808?style=flat-square&amp;logo=shadcnui&amp;logoColor=white" />
 
-</div>
+**Data & messaging**
+
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-080808?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
+<img alt="Drizzle ORM" src="https://img.shields.io/badge/Drizzle%20ORM-080808?style=flat-square&amp;logo=drizzle&amp;logoColor=white" />
+<img alt="Redis" src="https://img.shields.io/badge/Redis-080808?style=flat-square&amp;logo=redis&amp;logoColor=white" />
+<img alt="BullMQ" src="https://img.shields.io/badge/BullMQ-080808?style=flat-square&amp;logoColor=white" />
+
+**Infrastructure & delivery**
+
+<img alt="Docker" src="https://img.shields.io/badge/Docker-080808?style=flat-square&amp;logo=docker&amp;logoColor=white" />
+<img alt="Terraform" src="https://img.shields.io/badge/Terraform-080808?style=flat-square&amp;logo=terraform&amp;logoColor=white" />
+<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-080808?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" />
+<img alt="R2" src="https://img.shields.io/badge/R2-080808?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" />
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-080808?style=flat-square&amp;logo=githubactions&amp;logoColor=white" />
+<img alt="Turborepo" src="https://img.shields.io/badge/Turborepo-080808?style=flat-square&amp;logo=turborepo&amp;logoColor=white" />
+<img alt="pnpm" src="https://img.shields.io/badge/pnpm-080808?style=flat-square&amp;logo=pnpm&amp;logoColor=white" />
+
+**Observability & assurance**
+
+<img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-080808?style=flat-square&amp;logo=opentelemetry&amp;logoColor=white" />
+<img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-080808?style=flat-square&amp;logo=prometheus&amp;logoColor=white" />
+<img alt="Grafana" src="https://img.shields.io/badge/Grafana-080808?style=flat-square&amp;logo=grafana&amp;logoColor=white" />
+<img alt="Loki" src="https://img.shields.io/badge/Loki-080808?style=flat-square&amp;logo=grafana&amp;logoColor=white" />
+<img alt="Tempo" src="https://img.shields.io/badge/Tempo-080808?style=flat-square&amp;logo=grafana&amp;logoColor=white" />
+<img alt="Sentry" src="https://img.shields.io/badge/Sentry-080808?style=flat-square&amp;logo=sentry&amp;logoColor=white" />
+<img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-080808?style=flat-square&amp;logoColor=white" />
+<img alt="Vitest" src="https://img.shields.io/badge/Vitest-080808?style=flat-square&amp;logo=vitest&amp;logoColor=white" />
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-080808?style=flat-square&amp;logoColor=white" />
+<img alt="k6" src="https://img.shields.io/badge/k6-080808?style=flat-square&amp;logo=k6&amp;logoColor=white" />
+
+**Security & development tools**
+
+<img alt="Insomnia" src="https://img.shields.io/badge/Insomnia-080808?style=flat-square&amp;logo=insomnia&amp;logoColor=white" />
+<img alt="dnSpy" src="https://img.shields.io/badge/dnSpy-080808?style=flat-square&amp;logoColor=white" />
+<img alt="Ghidra" src="https://img.shields.io/badge/Ghidra-080808?style=flat-square&amp;logoColor=white" />
+<img alt="Burp Suite" src="https://img.shields.io/badge/Burp%20Suite-080808?style=flat-square&amp;logo=burpsuite&amp;logoColor=white" />
+<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-080808?style=flat-square&amp;logo=wireshark&amp;logoColor=white" />
+<img alt="Nmap" src="https://img.shields.io/badge/Nmap-080808?style=flat-square&amp;logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-080808?style=flat-square&amp;logo=git&amp;logoColor=white" />
+<img alt="Linux" src="https://img.shields.io/badge/Linux-080808?style=flat-square&amp;logo=linux&amp;logoColor=white" />
+
+### Architectural principles
+
+<sub>Domain-driven design · Hexagonal architecture · Modular monoliths · Event-driven processing · Transactional integrity · Defense in depth · Observability by design</sub>
+
+---
+
+<div align="center"><sub>Understand the system. Engineer with intent.</sub></div>
