@@ -2,13 +2,9 @@
 
 <img src="./assets/12fff55c92ec06a4703e1b97936919c9.gif" width="640" alt="Animated profile banner" />
 
-<h1>hauntedsoon</h1>
-<b>FULL-STACK DEVELOPER &nbsp; / &nbsp; PENTESTER &nbsp; / &nbsp; REVERSE ENGINEER</b>
+<br/>
 
-<br/><br/>
-
-<b>I build systems with security in mind.</b><br/>
-<i>From application architecture to binary analysis.</i>
+<b>Software engineering &amp; security research.</b>
 
 <br/><br/>
 
